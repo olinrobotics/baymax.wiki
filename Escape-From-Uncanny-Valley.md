@@ -7,3 +7,11 @@ Congratulations!
 You can now type commands into the serial monitor to get the robot to do things. Make sure you're sending Noline, and not Newline messages. 
 
 -Ever
+
+3/16/2018
+
+I worked with Rocko to get our robot working again. For whatever reason, whenever we tried to run code on our robot prior,it simply wouldn't move. We figured out that there was actually a problem with the estop switch on the robot. It wasn't connected properly, and gave a constant reading of being estopped in the code. This prevented the rest of the code from running. Rocko and I took out the estop switch on the bot and resoldered the connections such that we shouldn't have that problem again. The robot can move according to commands now. :)
+
+To troubleshoot, I started by uploading code to the robot to move individual servos to make sure all of the motors were working properly and none was just broken and drawing a ton of current. Rocko realized that we should probably also test the estop switch once we looked through the code, and changed and if statement so that it always read true instead of relying on the estop. When we did that, the robot could move just fine. We continued troubleshooting by reading what the estop was sending to the arduino, and found that the reading didn't change according to when we flipped the physical switch, so we knew the problem lied in the physical estop. We took the estop out and resoldered all of the connections, changed the code back to normal, and viola! Everything works just fine now.
+
+-Ever
