@@ -4,12 +4,12 @@ The Baymax Project Team seeks to create a home health care robot that can take c
 
 ### Documentation
 * Documentation Guide
-** Set-Up and Troubleshooting
-*** Guide
-*** Example Page
-** Process Documentation
-*** Guide
-*** Example Page
+* Set-Up and Troubleshooting
+ * Guide
+ * Example Page
+* Process Documentation
+ * Guide
+ * Example Page
 
 ### Set-Up and Troubleshooting
 * Arduino
