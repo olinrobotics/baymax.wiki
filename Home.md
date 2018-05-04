@@ -12,6 +12,7 @@ The Baymax Project Team seeks to create a home health care robot that can take c
 ### Set-Up and Troubleshooting
 * Arduino
 * Synthespian
+* Grab Cad
 
 ### Process Documenation
 * [Peekaboo: Ever](https://github.com/olinrobotics/baymax/wiki/Escape-From-Uncanny-Valley)
