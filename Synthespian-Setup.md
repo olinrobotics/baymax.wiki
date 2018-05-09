@@ -9,5 +9,7 @@
 * Tools > Board > Arduino/Genuino Mega or Mega 2560
 * Tools > Processor > AT Mega 2560 (Mega 2560)
 * Tools > Port > /dev/ttyAMC0(Arduino/Genuino Mega or Mega 2560)
+8. Upload "_2017_SynthespianTemplateRevD.ino.ino" in Arduino IDE to the synthespian.
+9. Open a serial monitor in Arduino IDE and make sure that you're sending "Noline" rather than "Newline" messages.
 
-Upload "_2017_SynthespianTemplateRevD.ino.ino" in Arduino IDE to the synthespian. 
+Congratulations! You can now send commands to the synthespian over the Serial Monitor.
