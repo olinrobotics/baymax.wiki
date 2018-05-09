@@ -17,5 +17,5 @@ The Baymax Project Team seeks to create fun and natural interactions between hum
 ### Process Documenation
 * [Peekaboo: Ever](https://github.com/olinrobotics/baymax/wiki/Escape-From-Uncanny-Valley)
 
-Last Updated: May 4, 2018
-By: Sophia Nielsen
+Last Updated: May 9, 2018
+By: Everardo Gonzalez
