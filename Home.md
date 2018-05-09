@@ -1,6 +1,6 @@
 Welcome to the Baymax wiki!
 
-The Baymax Project Team seeks to create a home health care robot that can take care of basic psychological, emotional, and physical needs. We're currently in our first semester of research, with several members coming from the semester-long Satyrnox Project Team, where we managed to create a Synthespian capable of interacting with people.
+The Baymax Project Team seeks to create fun and natural interactions between humans and robots. This entails experiments with different kinds of interactions between people and our synthespian, Frank. We're moving on to our second semester of research where we're focusing on utilizing computer vision and audio processing to help foster these interactions.
 
 ### Documentation
 * Documentation Guide
